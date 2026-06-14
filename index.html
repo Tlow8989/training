@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0f1419">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Trainingsplan">
+<title>Trainingsplan 2026</title>
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgMTgwIDE4MCI+PHJlY3Qgd2lkdGg9IjE4MCIgaGVpZ2h0PSIxODAiIHJ4PSI0MCIgZmlsbD0iIzBmMTQxOSIvPjxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjE1MiIgaGVpZ2h0PSIxNTIiIHJ4PSIzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY2YTNkIiBzdHJva2Utd2lkdGg9IjMiIG9wYWNpdHk9IjAuNSIvPjx0ZXh0IHg9IjkwIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOTIiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZjZhM2QiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PHJlY3QgeD0iNDYiIHk9IjEyOCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjkiIHJ4PSI0IiBmaWxsPSIjMmRkNGJmIi8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxMzIiIHI9IjExIiBmaWxsPSIjZmY2YTNkIi8+PGNpcmNsZSBjeD0iMTM0IiBjeT0iMTMyIiByPSIxMSIgZmlsbD0iI2ZmNmEzZCIvPjwvc3ZnPg==">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgMTgwIDE4MCI+PHJlY3Qgd2lkdGg9IjE4MCIgaGVpZ2h0PSIxODAiIHJ4PSI0MCIgZmlsbD0iIzBmMTQxOSIvPjxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjE1MiIgaGVpZ2h0PSIxNTIiIHJ4PSIzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY2YTNkIiBzdHJva2Utd2lkdGg9IjMiIG9wYWNpdHk9IjAuNSIvPjx0ZXh0IHg9IjkwIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOTIiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZjZhM2QiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PHJlY3QgeD0iNDYiIHk9IjEyOCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjkiIHJ4PSI0IiBmaWxsPSIjMmRkNGJmIi8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxMzIiIHI9IjExIiBmaWxsPSIjZmY2YTNkIi8+PGNpcmNsZSBjeD0iMTM0IiBjeT0iMTMyIiByPSIxMSIgZmlsbD0iI2ZmNmEzZCIvPjwvc3ZnPg==">
+<style>
+:root{
+  --bg:#0f1419; --bg2:#171e26; --card:#1c2530; --card2:#222d3a;
+  --line:#2d3a48; --txt:#eef3f8; --mut:#8a99aa; --acc:#ff6a3d; --acc2:#2dd4bf;
+  --good:#34d399; --warn:#fbbf24; --bad:#f87171; --blue:#60a5fa;
+  --r:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;line-height:1.45;overscroll-behavior-y:none}
+body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,var(--bg) 70%,rgba(15,20,25,.0));
+  padding:calc(env(safe-area-inset-top) + 14px) 16px 10px}
+header .wrap{padding:0}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--acc),#ff9166);
+  display:flex;align-items:center;justify-content:center;font-weight:800;color:#1a0f08;font-size:18px}
+.brand h1{font-size:18px;margin:0;letter-spacing:.3px;font-weight:750}
+.brand .sub{font-size:12px;color:var(--mut);margin-top:1px}
+h2{font-size:15px;letter-spacing:.5px;text-transform:uppercase;color:var(--mut);margin:22px 4px 10px;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:14px}
+.card.tight{padding:13px 14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.muted{color:var(--mut)}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:4px 9px;border-radius:99px;background:var(--card2);color:var(--mut);border:1px solid var(--line)}
+.chip.acc{background:rgba(255,106,61,.14);color:var(--acc);border-color:transparent}
+.chip.deload{background:rgba(96,165,250,.15);color:var(--blue);border-color:transparent}
+.chip.goal{background:rgba(52,211,153,.15);color:var(--good);border-color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:none;cursor:pointer;
+  background:var(--acc);color:#190d06;font-weight:700;font-size:15px;padding:12px 16px;border-radius:12px;width:100%}
+.btn:active{transform:scale(.985)}
+.btn.sec{background:var(--card2);color:var(--txt);border:1px solid var(--line)}
+.btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc);font-weight:700}
+.btn.sm{padding:9px 12px;font-size:13px;width:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.stat{background:var(--card2);border-radius:12px;padding:12px;text-align:center}
+.stat .n{font-size:22px;font-weight:800;line-height:1.1}
+.stat .l{font-size:11px;color:var(--mut);margin-top:3px;text-transform:uppercase;letter-spacing:.4px}
+.stat .n small{font-size:12px;font-weight:600;color:var(--mut)}
+input,select,textarea{font-family:inherit;font-size:16px;background:var(--bg2);color:var(--txt);
+  border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--acc)}
+label.f{display:block;font-size:12px;color:var(--mut);margin:0 0 5px 2px;font-weight:600}
+.field{margin-bottom:12px}
+.exr{border-top:1px solid var(--line);padding:12px 0}
+.exr:first-child{border-top:none}
+.exr .nm{font-weight:650;font-size:14.5px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.exr .tgt{font-size:11px;color:var(--mut);font-weight:600;background:var(--card2);padding:3px 8px;border-radius:99px}
+.sets{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;align-items:center}
+.sets .sl{font-size:12px;color:var(--mut);font-weight:700;width:34px}
+.sets input{padding:9px 10px;text-align:center}
+.minih{font-size:11px;color:var(--mut);text-align:center;font-weight:600}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(23,30,38,.92);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);
+  padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
+nav .inner{max-width:560px;margin:0 auto;display:flex;justify-content:space-around}
+nav button{background:none;border:none;color:var(--mut);font-size:10.5px;font-weight:600;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 10px;flex:1}
+nav button svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{color:var(--acc)}
+.view{display:none;animation:fade .25s ease}
+.view.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.bar{height:9px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-top:7px}
+.bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#ff9166);border-radius:99px;transition:width .5s}
+.bar.green > i{background:linear-gradient(90deg,var(--good),#6ee7b7)}
+.bar.blue > i{background:linear-gradient(90deg,var(--blue),#93c5fd)}
+.weekitem{cursor:pointer}
+.weekitem .hd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.weekbody{display:none;margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.weekitem.open .weekbody{display:block}
+.zone{display:flex;justify-content:space-between;padding:7px 10px;border-radius:9px;margin-bottom:5px;font-size:13px}
+.zone b{font-weight:700}
+canvas{width:100%;display:block}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom));
+  background:var(--good);color:#06281c;font-weight:700;padding:11px 18px;border-radius:99px;z-index:50;
+  opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(-4px)}
+.done{position:relative}
+.done::after{content:"✓ erledigt";position:absolute;top:12px;right:14px;font-size:11px;font-weight:700;
+  color:var(--good);background:rgba(52,211,153,.15);padding:3px 9px;border-radius:99px}
+.seg{display:flex;background:var(--bg2);border-radius:11px;padding:4px;gap:4px;margin-bottom:14px}
+.seg button{flex:1;border:none;background:none;color:var(--mut);font-weight:650;font-size:13px;padding:9px;border-radius:8px;cursor:pointer}
+.seg button.on{background:var(--acc);color:#190d06}
+.hist{font-size:12.5px;color:var(--mut);padding:8px 0;border-top:1px dashed var(--line);display:flex;justify-content:space-between}
+.hist:first-child{border-top:none}
+.empty{text-align:center;color:var(--mut);font-size:13px;padding:14px}
+small.note{font-size:11.5px;color:var(--mut)}
+.kpi{font-size:13px;color:var(--mut);margin-top:4px}
+.tmr{text-align:center;border-radius:20px;padding:22px 16px;margin-bottom:14px;transition:background .3s}
+.tmr.work{background:linear-gradient(160deg,rgba(255,106,61,.22),rgba(255,106,61,.06));border:1px solid var(--acc)}
+.tmr.rest{background:linear-gradient(160deg,rgba(45,212,191,.20),rgba(45,212,191,.05));border:1px solid var(--acc2)}
+.tmr.prep{background:linear-gradient(160deg,rgba(96,165,250,.20),rgba(96,165,250,.05));border:1px solid var(--blue)}
+.tmr .ph{font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.tmr .big{font-size:72px;font-weight:850;line-height:1;margin:6px 0;font-variant-numeric:tabular-nums}
+.tmr .exn{font-size:22px;font-weight:750;margin-top:4px}
+.tmr .extip{font-size:13px;color:var(--mut);margin-top:5px;min-height:18px}
+.tmr .nxt{font-size:12.5px;color:var(--mut);margin-top:10px}
+.tmr .swapb{display:inline-block;font-size:10px;font-weight:700;color:var(--blue);background:rgba(96,165,250,.16);padding:2px 7px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.tmrctl{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px;margin-bottom:10px}
+.ovbar{height:7px;background:var(--bg2);border-radius:99px;overflow:hidden;margin:4px 0 14px}
+.ovbar > i{display:block;height:100%;background:var(--acc);transition:width .4s}
+.exlist{font-size:13px}
+.exlist div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap brand">
+  <div><h1 style="font-size:16px">Trainingsplan 2026</h1><div class="sub" id="hdrsub">Halbjahr 1 · KW 25–50</div></div>
+  <span id="syncdot" class="chip" style="margin-left:auto;cursor:pointer" onclick="go('prog')">○ kein Sync</span>
+</div></header>
+
+<main class="wrap">
+  <!-- HEUTE -->
+  <section class="view on" id="v-heute"></section>
+  <!-- PLAN -->
+  <section class="view" id="v-plan"></section>
+  <!-- HOTEL -->
+  <section class="view" id="v-hotel"></section>
+  <!-- LOG -->
+  <section class="view" id="v-log"></section>
+  <!-- FORTSCHRITT -->
+  <section class="view" id="v-prog"></section>
+</main>
+
+<nav><div class="inner">
+  <button data-v="heute" class="on" onclick="go('heute')"><svg viewBox="0 0 24 24"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/></svg>Heute</button>
+  <button data-v="plan" onclick="go('plan')"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Plan</button>
+  <button data-v="hotel" onclick="go('hotel')"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V4h6v3M12 11v5M9.5 13.5h5"/></svg>Hotel</button>
+  <button data-v="log" onclick="go('log')"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Eintragen</button>
+  <button data-v="prog" onclick="go('prog')"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 16l3-4 3 2 4-6"/></svg>Fortschritt</button>
+</div></nav>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== PLAN DATA (aus Trainingsplan_Halbjahr1_2026.xlsx) ===== */
+const PLAN = [{"kw": 25, "period": "15.06.–21.06.2026", "phase": "Base / Rhythmus finden", "radGoal": "Rad 50 km", "radKm": 50, "laufGoal": "Lauf 8 km", "weightGoal": 100, "sets": 3, "deload": false}, {"kw": 26, "period": "22.06.–28.06.2026", "phase": "Base", "radGoal": "Rad 60 km", "radKm": 60, "laufGoal": "Lauf 9 km (+opt 5)", "weightGoal": 99.7, "sets": 3, "deload": false}, {"kw": 27, "period": "29.06.–05.07.2026", "phase": "Base", "radGoal": "Rad 70 km", "radKm": 70, "laufGoal": "Lauf 10 km (+opt 5)", "weightGoal": 99.4, "sets": 3, "deload": false}, {"kw": 28, "period": "06.07.–12.07.2026", "phase": "⬇ Entlastung", "radGoal": "Rad 45 km", "radKm": 45, "laufGoal": "Lauf 7 km", "weightGoal": 99.2, "sets": 2, "deload": true}, {"kw": 29, "period": "13.07.–19.07.2026", "phase": "Rad-Aufbau", "radGoal": "Rad 80 km", "radKm": 80, "laufGoal": "Lauf 10 km (+opt 5)", "weightGoal": 98.9, "sets": 3, "deload": false}, {"kw": 30, "period": "20.07.–26.07.2026", "phase": "Rad-Aufbau", "radGoal": "Rad 90 km", "radKm": 90, "laufGoal": "Lauf 10 km (+opt 6)", "weightGoal": 98.6, "sets": 3, "deload": false}, {"kw": 31, "period": "27.07.–02.08.2026", "phase": "Rad-Aufbau", "radGoal": "Rad 100 km", "radKm": 100, "laufGoal": "Lauf 10 km (+opt 6)", "weightGoal": 98.3, "sets": 3, "deload": false}, {"kw": 32, "period": "03.08.–09.08.2026", "phase": "⬇ Entlastung", "radGoal": "Rad 60 km", "radKm": 60, "laufGoal": "Lauf 7 km", "weightGoal": 98, "sets": 2, "deload": true}, {"kw": 33, "period": "10.08.–16.08.2026", "phase": "Rad-Aufbau", "radGoal": "Rad 110 km", "radKm": 110, "laufGoal": "Lauf 10 km (+opt 5)", "weightGoal": 97.8, "sets": 3, "deload": false}, {"kw": 34, "period": "17.08.–23.08.2026", "phase": "Rad-Aufbau", "radGoal": "Rad 120 km", "radKm": 120, "laufGoal": "Lauf 10 km (+opt 6)", "weightGoal": 97.5, "sets": 3, "deload": false}, {"kw": 35, "period": "24.08.–30.08.2026", "phase": "Peak Long-Ride (130 km)", "radGoal": "Rad 130 km", "radKm": 130, "laufGoal": "Lauf 9 km (+opt 5)", "weightGoal": 97.2, "sets": 3, "deload": false}, {"kw": 36, "period": "31.08.–06.09.2026", "phase": "⬇ Taper", "radGoal": "Rad 70 km", "radKm": 70, "laufGoal": "Lauf 8 km", "weightGoal": 96.9, "sets": 2, "deload": true}, {"kw": 37, "period": "07.09.–13.09.2026", "phase": "Test: Fünf-Seen 100 km", "radGoal": "Rad 100 km Test", "radKm": 100, "laufGoal": "Lauf 6 km", "weightGoal": 96.6, "sets": 3, "deload": false}, {"kw": 38, "period": "14.09.–20.09.2026", "phase": "🏁 ZIEL · 150 km Oberstdorf", "radGoal": "Rad 150 km Ziel", "radKm": 150, "laufGoal": "Lauf 5 km", "weightGoal": 96.4, "sets": 3, "deload": false}, {"kw": 39, "period": "21.09.–27.09.2026", "phase": "⬇ Erholung", "radGoal": "Rad 45 km", "radKm": 45, "laufGoal": "Lauf 6 km", "weightGoal": 96.1, "sets": 2, "deload": true}, {"kw": 40, "period": "28.09.–04.10.2026", "phase": "Herbst: Lauf + Kraft, Rad n. Wetter", "radGoal": "Rad 70 km", "radKm": 70, "laufGoal": "Lauf 10 km (+opt 5)", "weightGoal": 95.8, "sets": 3, "deload": false}, {"kw": 41, "period": "05.10.–11.10.2026", "phase": "Aufbau", "radGoal": "Rad 80 km", "radKm": 80, "laufGoal": "Lauf 10 km (+opt 6)", "weightGoal": 95.5, "sets": 3, "deload": false}, {"kw": 42, "period": "12.10.–18.10.2026", "phase": "Aufbau", "radGoal": "Rad 70 km", "radKm": 70, "laufGoal": "Lauf 11 km (+opt 6)", "weightGoal": 95.2, "sets": 3, "deload": false}, {"kw": 43, "period": "19.10.–25.10.2026", "phase": "⬇ Entlastung", "radGoal": "Rad 50 km", "radKm": 50, "laufGoal": "Lauf 8 km", "weightGoal": 95, "sets": 2, "deload": true}, {"kw": 44, "period": "26.10.–01.11.2026", "phase": "Aufbau", "radGoal": "Rad 70 km", "radKm": 70, "laufGoal": "Lauf 10 km (+opt 5)", "weightGoal": 94.7, "sets": 3, "deload": false}, {"kw": 45, "period": "02.11.–08.11.2026", "phase": "Aufbau", "radGoal": "Rad 70 km", "radKm": 70, "laufGoal": "Lauf 11 km (+opt 6)", "weightGoal": 94.4, "sets": 3, "deload": false}, {"kw": 46, "period": "09.11.–15.11.2026", "phase": "Aufbau", "radGoal": "Rad 60 km", "radKm": 60, "laufGoal": "Lauf 11 km (+opt 6)", "weightGoal": 94.1, "sets": 3, "deload": false}, {"kw": 47, "period": "16.11.–22.11.2026", "phase": "⬇ Entlastung", "radGoal": "Rad 50 km", "radKm": 50, "laufGoal": "Lauf 8 km", "weightGoal": 93.8, "sets": 2, "deload": true}, {"kw": 48, "period": "23.11.–29.11.2026", "phase": "Stabilisierung", "radGoal": "Rad 60 km", "radKm": 60, "laufGoal": "Lauf 11 km (+opt 6)", "weightGoal": 93.6, "sets": 3, "deload": false}, {"kw": 49, "period": "30.11.–06.12.2026", "phase": "Stabilisierung", "radGoal": "Rad 60 km", "radKm": 60, "laufGoal": "Lauf 12 km (+opt 6)", "weightGoal": 93.3, "sets": 3, "deload": false}, {"kw": 50, "period": "07.12.–13.12.2026", "phase": "Check-in / Abschluss H1", "radGoal": "Rad 50 km", "radKm": 50, "laufGoal": "Lauf 10 km (+opt 5)", "weightGoal": 93, "sets": 3, "deload": false}];
+const PLAN_KRAFT={A:[["Beinpresse (ROM kontrolliert)", "10–12"], ["Brustpresse Maschine", "10"], ["Beinbeuger Maschine", "12"], ["Latzug", "10"], ["Seitheben Kabel (leicht)", "12–15"], ["Pallof Press / Plank", "40s"], ["Finisher: Rudergerät", "3×300m"]],B:[["Hip Thrust / leichtes RDL", "10"], ["Wadenheben", "12"], ["Rudern Maschine/Kabel", "10"], ["Sandbag / Farmers Carry", "40m"], ["Bizeps / Trizeps Kabel", "12"], ["Bauch Maschine / Anti-Rotation", "15"], ["Finisher: Rudergerät", "3×300m"]]};
+const GOALS = {
+  weightStart:100, weightEnd:93, vo2:44,
+  ride:"150 km München → Oberstdorf (KW38, 14.–20.09.)",
+  test:"Fünf-Seen-Rundfahrt 100 km (KW37, ~13.09.)"
+};
+const ZONES = [
+  ["Z1","< 127","Recovery","#3b4654"],
+  ["Z2","130–148","Aerob · Long-Ride & Läufe","#2563eb"],
+  ["Z3","149–160","Tempo · sparsam","#0d9488"],
+  ["Z4","160–172","Threshold","#d97706"],
+  ["Z5","173–195","VO2max · selten","#dc2626"]
+];
+/* ===== REISE-/HOTEL-WORKOUT (20/10, aus Excel) ===== */
+const REISE = {
+  A: { title:"Session A · 8er-Zirkel", dur:"~16 Min (4 Runden)", rounds:4, expressRounds:2,
+    exercises:[
+      {n:"Squat Thrust", tip:"OHNE Sprung: Hände ablegen, Füße einzeln zurückstellen, aufstehen"},
+      {n:"Russian Twist", tip:"Core – Füße bei Bedarf ablegen"},
+      {n:"Reverse Lunge", tip:"kontrolliert, bis 90° (knieschonendste Lunge)"},
+      {n:"Push-ups", tip:"Schräg/Wand als Regression möglich"},
+      {n:"Squat", tip:"bis 90°, sauber"},
+      {n:"Side Plank Reach", tip:"Seite pro Runde wechseln"},
+      {n:"Alt. Glute Bridge Hold", tip:"Po fest, knieschonend"},
+      {n:"Mountain Climbers", tip:"zügig, aber kontrolliert"}
+    ], finishers:[] },
+  B: { title:"Session B · Fat-Burn lang", dur:"~22 Min", rounds:1, expressRounds:1,
+    exercises:[
+      {n:"Push Ups", tip:"Schräg/Wand als Regression"},
+      {n:"Shoulder Taps", tip:""},
+      {n:"Commandos", tip:"Unterarm ↔ Hochstütz, ruhig"},
+      {n:"Lat Pull to Push Up", tip:""},
+      {n:"Plank Toe Touches", tip:""},
+      {n:"Alt. Rear Lunges", tip:"kontrolliert, bis 90°"},
+      {n:"Squats", tip:"bis 90°"},
+      {n:"Alt. Curtsy Lunges", tip:"flach & langsam – oder Reverse Lunge"},
+      {n:"Wadenheben", tip:"statt Calf Hops – kein Hüpfen", swap:true},
+      {n:"Alt. Lateral Lunges", tip:"flach – oder Step-out-Squat"},
+      {n:"Crunch Pause", tip:""},
+      {n:"Oblique Crunch R", tip:""},
+      {n:"Oblique Crunch L", tip:""},
+      {n:"Twisting Tabletop Crunches", tip:""},
+      {n:"Reverse Crunch", tip:""},
+      {n:"Leg Lift + Hip Lift", tip:""},
+      {n:"Plank Knee Tucks", tip:""},
+      {n:"Reverse Lunge im Wechsel", tip:"statt Jump Split Lunges – kein Sprung", swap:true},
+      {n:"Speed-Squats ohne Sprung", tip:"statt Pop Squats", swap:true},
+      {n:"Frog Extensions", tip:""},
+      {n:"Squat Walks", tip:"flach halten"},
+      {n:"Squat-Pulses ohne Sprung", tip:"statt Squat Jumps", swap:true},
+      {n:"Skullcrusher Push Ups", tip:"Trizeps; bei Schulter Schräg"},
+      {n:"Mountain Climbers", tip:"zügig"},
+      {n:"Lateral Push Ups", tip:""},
+      {n:"Plank Rows", tip:"Rucksack optional"},
+      {n:"Superman Hold", tip:""}
+    ],
+    finishers:[
+      {n:"Marschierende High Knees", tip:"statt High Knees – kein Springen", swap:true},
+      {n:"Spiderman Push Ups", tip:"bei Schulter Schräg"},
+      {n:"Walk-out ohne Sprung", tip:"statt Burpees – kein Hochspringen", swap:true}
+    ] }
+};
+
+/* ===== STORAGE ===== */
+const DB_KEY="suu_train_2026_v1";
+let DB = load();
+function load(){ try{return JSON.parse(localStorage.getItem(DB_KEY))||fresh()}catch(e){return fresh()} }
+function fresh(){ return {strength:[],runs:[],rides:[],weights:[]} }
+function save(){ localStorage.setItem(DB_KEY, JSON.stringify(DB)); }
+
+/* ===== SYNC (Google Sheet via Apps Script) ===== */
+const SYNC_URL_KEY="suu_sync_url";
+function getSyncUrl(){ return localStorage.getItem(SYNC_URL_KEY)||""; }
+function setSyncUrl(u){ localStorage.setItem(SYNC_URL_KEY,(u||"").trim()); updateSyncDot(); }
+function mkid(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,7); }
+function ensureIds(){
+  let ch=false;
+  ['strength','runs','rides','weights'].forEach(t=>DB[t].forEach(e=>{
+    if(!e.id){e.id=mkid();ch=true;}
+    if(e.synced===undefined){e.synced=false;ch=true;}
+  }));
+  if(ch) save();
+}
+const TYPEMAP={strength:'strength',runs:'run',rides:'ride',weights:'weight'};
+function unsynced(){
+  let a=[];
+  ['strength','runs','rides','weights'].forEach(t=>DB[t].forEach(e=>{
+    if(!e.synced) a.push(Object.assign({type:TYPEMAP[t]}, e));
+  }));
+  return a;
+}
+function unsyncedCount(){ return unsynced().length; }
+let SYNCING=false, PENDING=false;
+async function pushSync(){
+  ensureIds();
+  const url=getSyncUrl(); if(!url){ updateSyncDot(); return; }
+  if(SYNCING){ PENDING=true; return; }
+  const batch=unsynced(); if(!batch.length){ updateSyncDot(); return; }
+  SYNCING=true; updateSyncDot('…');
+  try{
+    await fetch(url,{method:'POST',mode:'no-cors',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({entries:batch})});
+    const ids=new Set(batch.map(e=>e.id));
+    ['strength','runs','rides','weights'].forEach(t=>DB[t].forEach(e=>{ if(ids.has(e.id)) e.synced=true; }));
+    save(); SYNCING=false; updateSyncDot();
+  }catch(err){ SYNCING=false; updateSyncDot('off'); }
+  if(PENDING){ PENDING=false; pushSync(); }
+}
+function resyncAll(){ ['strength','runs','rides','weights'].forEach(t=>DB[t].forEach(e=>e.synced=false)); save(); toast('Sende alle Daten neu…'); pushSync(); }
+function updateSyncDot(state){
+  const el=document.getElementById('syncdot'); if(!el) return;
+  const url=getSyncUrl();
+  if(!url){ el.textContent='○ kein Sync'; el.style.color='var(--mut)'; return; }
+  if(state==='…'){ el.textContent='⟳ sync…'; el.style.color='var(--blue)'; return; }
+  const n=unsyncedCount();
+  if(state==='off'||n>0){ el.textContent='● '+n+' offen'; el.style.color='var(--warn)'; return; }
+  el.textContent='● gesichert'; el.style.color='var(--good)';
+}
+function syncCard(){
+  const url=getSyncUrl(), n=unsyncedCount();
+  return `<h2>Backup &amp; Sync · Google Sheet</h2>
+  <div class="card">
+    <div class="muted" style="font-size:13px;margin-bottom:8px">Web-App-URL deines Google-Sheet-Skripts eintragen – danach landet jeder Eintrag automatisch im Sheet, kein manuelles Backup nötig. Einrichtung: siehe Anleitung.</div>
+    <div class="field"><label class="f">Apps-Script Web-App-URL</label><input id="syncUrl" placeholder="https://script.google.com/macros/s/…/exec" value="${esc(url)}"></div>
+    <div class="grid2">
+      <button class="btn sec" onclick="setSyncUrl(document.getElementById('syncUrl').value);toast('URL gespeichert');pushSync()">URL speichern</button>
+      <button class="btn" onclick="pushSync();toast('Synchronisiere…')">Jetzt sync</button>
+    </div>
+    <div class="row" style="margin-top:10px"><span class="muted" style="font-size:13px">Status</span><span>${url?(n?('● '+n+' offen'):'● alles gesichert'):'○ noch kein Sync'}</span></div>
+    <button class="btn ghost sm" style="width:100%;margin-top:10px" onclick="resyncAll()">Alle Daten neu senden</button>
+  </div>`;
+}
+
+/* ===== HELPERS ===== */
+const $ = (s,r=document)=>r.querySelector(s);
+function parseStart(period){ // "15.06.–21.06.2026"
+  const m = period.match(/(\d{2})\.(\d{2})\./);
+  return m ? new Date(2026, +m[2]-1, +m[1]) : null;
+}
+function currentWeekIdx(){
+  const now = new Date(); now.setHours(0,0,0,0);
+  let idx = 0;
+  for(let i=0;i<PLAN.length;i++){
+    const s = parseStart(PLAN[i].period);
+    if(s && now >= s) idx = i;
+  }
+  // if before plan start, stay on first
+  return idx;
+}
+let SEL = currentWeekIdx();
+function wkLogs(kw){
+  return {
+    strength: DB.strength.filter(x=>x.kw===kw),
+    runs: DB.runs.filter(x=>x.kw===kw),
+    rides: DB.rides.filter(x=>x.kw===kw)
+  };
+}
+function sum(a){return a.reduce((s,x)=>s+(+x||0),0)}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1700);}
+function esc(s){return (s||"").replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function todayStr(){const d=new Date();return d.toISOString().slice(0,10)}
+
+/* ===== NAV ===== */
+function go(v){
+  if(T && v!=='hotel') T.running=false; // Timer pausieren beim Verlassen
+  document.querySelectorAll('.view').forEach(e=>e.classList.remove('on'));
+  $('#v-'+v).classList.add('on');
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===v));
+  window.scrollTo(0,0);
+  if(v==='heute') renderHeute();
+  if(v==='plan') renderPlan();
+  if(v==='hotel') renderHotel();
+  if(v==='log') renderLog();
+  if(v==='prog') renderProg();
+}
+
+/* ===== HEUTE ===== */
+function renderHeute(){
+  const i = currentWeekIdx(), w = PLAN[i];
+  const lg = wkLogs(w.kw);
+  const ridekm = sum(lg.rides.map(r=>r.km));
+  const runkm = sum(lg.runs.map(r=>r.km));
+  const kraft = lg.strength.length;
+  const now = new Date(); now.setHours(0,0,0,0);
+  const start = parseStart(w.period);
+  const preStart = now < parseStart(PLAN[0].period);
+  $('#hdrsub').textContent = "KW "+w.kw+" · "+w.phase;
+  let lauf = w.laufGoal.match(/(\d+)/); lauf = lauf?+lauf[1]:0;
+  const zonesHTML = ZONES.map(z=>`<div class="zone" style="background:${z[3]}22"><span><b style="color:${z[3]}">${z[0]}</b> &nbsp;${z[1]}</span><span class="muted">${z[2]}</span></div>`).join('');
+  $('#v-heute').innerHTML = `
+   ${preStart?`<div class="card tight" style="border-color:var(--acc)"><b>Plan startet am 15.06.2026</b><div class="muted" style="font-size:13px">Bis dahin siehst du hier schon KW 25. Trag los, sobald's startet 💪</div></div>`:''}
+   <div class="card">
+     <div class="row"><div><div style="font-size:13px" class="muted">${w.period}</div>
+       <div style="font-size:21px;font-weight:800;margin-top:2px">KW ${w.kw}</div></div>
+       <div style="text-align:right">${w.deload?'<span class="chip deload">Entlastung</span>':'<span class="chip acc">'+ (w.sets) +' Sätze</span>'}</div>
+     </div>
+     <div style="margin-top:6px;font-weight:600">${esc(w.phase)}</div>
+   </div>
+
+   <h2>Diese Woche</h2>
+   <div class="card tight">
+     <div class="row"><span><b>🚴 Rad</b> <span class="muted">Ziel ${w.radKm} km</span></span><b>${ridekm} km</b></div>
+     <div class="bar blue"><i style="width:${Math.min(100,w.radKm?ridekm/w.radKm*100:0)}%"></i></div>
+   </div>
+   <div class="card tight">
+     <div class="row"><span><b>🏃 Lauf</b> <span class="muted">Ziel ${esc(w.laufGoal.replace('Lauf ',''))}</span></span><b>${runkm} km</b></div>
+     <div class="bar green"><i style="width:${Math.min(100,lauf?runkm/lauf*100:0)}%"></i></div>
+   </div>
+   <div class="card tight">
+     <div class="row"><span><b>💪 Kraft</b> <span class="muted">Ziel 2 Einheiten (A + B)</span></span><b>${kraft}/2</b></div>
+     <div class="bar"><i style="width:${Math.min(100,kraft/2*100)}%"></i></div>
+   </div>
+
+   <h2>Schnell eintragen</h2>
+   <div class="grid2">
+     <button class="btn sec" onclick="openLog('strength','A',${w.kw})">💪 Kraft A</button>
+     <button class="btn sec" onclick="openLog('strength','B',${w.kw})">💪 Kraft B</button>
+     <button class="btn sec" onclick="openLog('run','L1',${w.kw})">🏃 Lauf</button>
+     <button class="btn sec" onclick="openLog('ride','',${w.kw})">🚴 Long-Ride</button>
+   </div>
+   <button class="btn" style="margin-top:10px" onclick="openLog('weight','',${w.kw})">⚖️ Gewicht eintragen</button>
+
+   <h2>Herzfrequenz-Zonen <span class="muted" style="text-transform:none;font-weight:500">(HRmax 195)</span></h2>
+   <div class="card tight">${zonesHTML}</div>
+
+   <h2>Saison-Ziele</h2>
+   <div class="card">
+     <div class="kpi">🏁 <b style="color:var(--txt)">${esc(GOALS.ride)}</b></div>
+     <div class="kpi">🧪 Test: ${esc(GOALS.test)}</div>
+     <div class="kpi">⚖️ ${GOALS.weightStart} → ${GOALS.weightEnd} kg &nbsp;·&nbsp; 🫁 VO2max-Start ${GOALS.vo2}</div>
+   </div>`;
+}
+
+/* ===== PLAN ===== */
+function renderPlan(){
+  const cur = currentWeekIdx();
+  $('#v-plan').innerHTML = '<h2>26 Wochen · KW 25–50</h2>' + PLAN.map((w,i)=>{
+    const lg = wkLogs(w.kw);
+    const done = lg.strength.length + lg.runs.length + lg.rides.length;
+    return `<div class="card weekitem ${i===cur?'open':''}" onclick="this.classList.toggle('open')">
+      <div class="hd">
+        <div><b>KW ${w.kw}</b> <span class="muted" style="font-size:12px">${w.period}</span>
+          <div style="font-size:13px;margin-top:2px">${esc(w.phase)}</div></div>
+        <div style="text-align:right">
+          ${i===cur?'<span class="chip acc">aktuell</span>':''}
+          ${w.deload?'<span class="chip deload">↓</span>':''}
+          ${done?'<div style="font-size:11px;color:var(--good);margin-top:4px">'+done+' ✓</div>':''}
+        </div>
+      </div>
+      <div class="weekbody">
+        <div class="grid3" style="margin-bottom:12px">
+          <div class="stat"><div class="n">${w.radKm}<small> km</small></div><div class="l">Rad</div></div>
+          <div class="stat"><div class="n">${(w.laufGoal.match(/\d+/)||['–'])[0]}<small> km</small></div><div class="l">Lauf</div></div>
+          <div class="stat"><div class="n">${w.sets}<small>×</small></div><div class="l">Sätze Kraft</div></div>
+        </div>
+        ${kraftBlock("Kraft A · Ganzkörper (Maschinen)", PLAN_KRAFT.A, w.sets)}
+        ${kraftBlock("Kraft B · Pull / Posterior", PLAN_KRAFT.B, w.sets)}
+        <div class="card2" style="background:var(--card2);border-radius:10px;padding:10px;font-size:13px;margin-top:4px">
+          🏃 <b>Lauf 1</b> ${esc(w.laufGoal.replace('Lauf ',''))} · HR 130–148 · Run-Walk ok<br>
+          🚴 <b>Long-Ride</b> ${w.radGoal.replace('Rad ','')} · Z2 (Fettstoffwechsel)
+        </div>
+        <button class="btn ghost sm" style="width:100%;margin-top:10px" onclick="event.stopPropagation();SEL=${i};go('log')">In dieser Woche eintragen →</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+function kraftBlock(title, list, sets){
+  return `<div style="margin-bottom:10px"><div style="font-size:12px;font-weight:700;color:var(--mut);margin-bottom:4px">${title}</div>`+
+    list.map(e=>`<div style="display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-bottom:1px solid var(--line)">
+      <span>${esc(e[0])}</span><span class="muted">${e[1].includes('×')?e[1]:sets+'×'+e[1]}</span></div>`).join('')+`</div>`;
+}
+
+/* ===== LOG (Eintragen) ===== */
+let LOGMODE = null; // {type, variant, kw}
+function openLog(type, variant, kw){
+  go('log');
+  const i = PLAN.findIndex(w=>w.kw===kw); if(i>=0) SEL=i;
+  LOGMODE = {type, variant, kw};
+  renderLog();
+  setTimeout(()=>$('#logform')?.scrollIntoView({behavior:'smooth',block:'start'}),60);
+}
+function renderLog(){
+  const w = PLAN[SEL];
+  const v = $('#v-log');
+  const head = `
+   <h2>Eintragen</h2>
+   <div class="card tight">
+     <label class="f">Woche</label>
+     <select id="selWeek" onchange="SEL=this.selectedIndex;LOGMODE=null;renderLog()">
+       ${PLAN.map((x,i)=>`<option ${i===SEL?'selected':''}>KW ${x.kw} · ${x.period} · ${x.phase}</option>`).join('')}
+     </select>
+   </div>
+   <div class="grid2" style="margin-bottom:6px">
+     <button class="btn sec" onclick="setLog('strength','A')">💪 Kraft A</button>
+     <button class="btn sec" onclick="setLog('strength','B')">💪 Kraft B</button>
+     <button class="btn sec" onclick="setLog('run','L1')">🏃 Lauf 1</button>
+     <button class="btn sec" onclick="setLog('run','L2')">😌 Lauf 2</button>
+     <button class="btn sec" onclick="setLog('ride','')">🚴 Long-Ride</button>
+     <button class="btn sec" onclick="setLog('weight','')">⚖️ Gewicht</button>
+   </div>`;
+  let form = '';
+  if(LOGMODE){
+    if(LOGMODE.type==='strength') form = strengthForm(LOGMODE.variant, w);
+    if(LOGMODE.type==='run') form = runForm(LOGMODE.variant, w);
+    if(LOGMODE.type==='ride') form = rideForm(w);
+    if(LOGMODE.type==='weight') form = weightForm();
+  } else {
+    form = `<div class="card empty">Wähle oben aus, was du eintragen willst.</div>`;
+  }
+  v.innerHTML = head + `<div id="logform">${form}</div>` + historyBlock(w.kw);
+}
+function setLog(type,variant){ LOGMODE={type,variant,kw:PLAN[SEL].kw}; renderLog();
+  setTimeout(()=>$('#logform')?.scrollIntoView({behavior:'smooth',block:'start'}),50); }
+
+function strengthForm(variant, w){
+  const list = PLAN_KRAFT[variant];
+  const prev = DB.strength.filter(x=>x.variant===variant).slice(-1)[0];
+  const sets = w.sets;
+  const ex = list.map((e,ei)=>{
+    const isTime = e[1].includes('s')||e[1].includes('m')||e[0].includes('Finisher')||e[0].includes('Plank');
+    let setrows='';
+    for(let s=0;s<sets;s++){
+      const pk = prev?.exercises?.[ei]?.sets?.[s];
+      setrows += `<div class="sets" style="margin-bottom:6px">
+        <span class="sl">Satz ${s+1}</span>
+        <input type="number" inputmode="decimal" placeholder="${isTime?'sek/m':'kg'}" data-ex="${ei}" data-s="${s}" data-k="kg" value="${pk?.kg??''}">
+        <input type="number" inputmode="numeric" placeholder="Wdh" data-ex="${ei}" data-s="${s}" data-k="reps" value="${pk?.reps??''}">
+      </div>`;
+    }
+    return `<div class="exr"><div class="nm">${esc(e[0])}<span class="tgt">${sets}×${e[1]}</span></div>
+      <div class="sets miniwrap"><span class="sl"></span><div class="minih">${isTime?'Sek/Meter':'kg'}</div><div class="minih">Wdh</div></div>
+      ${setrows}</div>`;
+  }).join('');
+  return `<div class="card">
+    <div class="row" style="margin-bottom:10px"><b style="font-size:16px">💪 Kraft ${variant} · KW ${w.kw}</b>
+      <span class="chip ${w.deload?'deload':'acc'}">${sets} Sätze</span></div>
+    <div class="grid3" style="margin-bottom:6px">
+      <div class="field"><label class="f">Datum</label><input type="date" id="sDate" value="${todayStr()}"></div>
+      <div class="field"><label class="f">KGW (kg)</label><input type="number" inputmode="decimal" id="sBw" placeholder="z.B. 98"></div>
+      <div class="field"><label class="f">Gefühl 1–10</label><input type="number" inputmode="numeric" id="sFeel" placeholder="7"></div>
+    </div>
+    ${ex}
+    <div class="field" style="margin-top:8px"><label class="f">Notizen</label><textarea id="sNotes" rows="2" placeholder="Session-Notizen…"></textarea></div>
+    <button class="btn" onclick="saveStrength('${variant}')">Speichern</button>
+    ${prev?`<small class="note" style="display:block;margin-top:8px">Vorausgefüllt mit deinen letzten Kraft-${variant}-Gewichten – passe an, was sich geändert hat.</small>`:''}
+  </div>`;
+}
+function saveStrength(variant){
+  const list = PLAN_KRAFT[variant];
+  const exercises = list.map((e,ei)=>{
+    const sets=[];
+    document.querySelectorAll(`[data-ex="${ei}"][data-k="kg"]`).forEach(inp=>{
+      const s=+inp.dataset.s;
+      const reps=document.querySelector(`[data-ex="${ei}"][data-s="${s}"][data-k="reps"]`);
+      sets[s]={kg:inp.value||null, reps:reps?.value||null};
+    });
+    return {name:e[0], sets};
+  });
+  DB.strength.push({kw:PLAN[SEL].kw, variant, date:$('#sDate').value, bw:$('#sBw').value||null,
+    feel:$('#sFeel').value||null, notes:$('#sNotes').value||'', exercises});
+  if($('#sBw').value) DB.weights.push({date:$('#sDate').value, kg:+$('#sBw').value});
+  save(); pushSync(); toast("Kraft "+variant+" gespeichert ✓"); LOGMODE=null; renderLog();
+}
+function runForm(variant, w){
+  const t = variant==='L1'?'Lauf 1 (Hauptlauf)':'Lauf 2 (optional)';
+  return `<div class="card">
+    <b style="font-size:16px">🏃 ${t} · KW ${w.kw}</b>
+    <div class="grid2" style="margin-top:10px">
+      <div class="field"><label class="f">Datum</label><input type="date" id="rDate" value="${todayStr()}"></div>
+      <div class="field"><label class="f">Distanz (km)</label><input type="number" inputmode="decimal" id="rKm" placeholder="${(w.laufGoal.match(/\d+/)||[''])[0]}"></div>
+      <div class="field"><label class="f">Zeit (min)</label><input type="number" inputmode="decimal" id="rTime" placeholder="z.B. 58"></div>
+      <div class="field"><label class="f">Ø HR</label><input type="number" inputmode="numeric" id="rHr" placeholder="138"></div>
+      <div class="field"><label class="f">Max HR</label><input type="number" inputmode="numeric" id="rMax" placeholder="155"></div>
+      <div class="field"><label class="f">Knie 0–10</label><input type="number" inputmode="numeric" id="rKnee" placeholder="0 = top"></div>
+    </div>
+    <div class="field"><label class="f">Notizen</label><textarea id="rNotes" rows="2"></textarea></div>
+    <button class="btn" onclick="saveRun('${variant}')">Speichern</button>
+  </div>`;
+}
+function saveRun(variant){
+  const km=+$('#rKm').value||0, time=+$('#rTime').value||0;
+  DB.runs.push({kw:PLAN[SEL].kw, variant, date:$('#rDate').value, km, time:time||null,
+    pace: km&&time? (time/km):null, hr:$('#rHr').value||null, maxhr:$('#rMax').value||null,
+    knee:$('#rKnee').value||null, notes:$('#rNotes').value||''});
+  save(); pushSync(); toast("Lauf gespeichert ✓"); LOGMODE=null; renderLog();
+}
+function rideForm(w){
+  return `<div class="card">
+    <b style="font-size:16px">🚴 Long-Ride · KW ${w.kw}</b>
+    <div class="muted" style="font-size:13px;margin:2px 0 8px">Ziel: ${esc(w.radGoal.replace('Rad ',''))} · Z2</div>
+    <div class="grid2">
+      <div class="field"><label class="f">Datum</label><input type="date" id="dDate" value="${todayStr()}"></div>
+      <div class="field"><label class="f">Distanz (km)</label><input type="number" inputmode="decimal" id="dKm" placeholder="${w.radKm}"></div>
+      <div class="field"><label class="f">Dauer (min)</label><input type="number" inputmode="decimal" id="dDur" placeholder="z.B. 120"></div>
+      <div class="field"><label class="f">Ø HR</label><input type="number" inputmode="numeric" id="dHr" placeholder="135"></div>
+      <div class="field"><label class="f">Höhenmeter</label><input type="number" inputmode="numeric" id="dClimb" placeholder="hm"></div>
+      <div class="field"><label class="f">Fueling</label><input id="dFuel" placeholder="Gels, Riegel…"></div>
+    </div>
+    <div class="field"><label class="f">Notizen</label><textarea id="dNotes" rows="2"></textarea></div>
+    <button class="btn" onclick="saveRide()">Speichern</button>
+  </div>`;
+}
+function saveRide(){
+  DB.rides.push({kw:PLAN[SEL].kw, date:$('#dDate').value, km:+$('#dKm').value||0,
+    dur:$('#dDur').value||null, hr:$('#dHr').value||null, climb:$('#dClimb').value||null,
+    fuel:$('#dFuel').value||'', notes:$('#dNotes').value||''});
+  save(); pushSync(); toast("Long-Ride gespeichert ✓"); LOGMODE=null; renderLog();
+}
+function weightForm(){
+  const last = DB.weights.slice(-1)[0];
+  return `<div class="card">
+    <b style="font-size:16px">⚖️ Gewicht</b>
+    <div class="muted" style="font-size:13px;margin:2px 0 10px">1×/Woche morgens nüchtern. ${last?'Letztes: '+last.kg+' kg':''}</div>
+    <div class="grid2">
+      <div class="field"><label class="f">Datum</label><input type="date" id="wDate" value="${todayStr()}"></div>
+      <div class="field"><label class="f">Gewicht (kg)</label><input type="number" inputmode="decimal" id="wKg" placeholder="z.B. 97.5"></div>
+    </div>
+    <button class="btn" onclick="saveWeight()">Speichern</button>
+  </div>`;
+}
+function saveWeight(){
+  const kg=+$('#wKg').value; if(!kg){toast("Gewicht eingeben");return;}
+  DB.weights.push({date:$('#wDate').value, kg}); save(); pushSync(); toast("Gewicht gespeichert ✓"); LOGMODE=null; renderLog();
+}
+function historyBlock(kw){
+  const lg = wkLogs(kw);
+  let items=[];
+  lg.strength.forEach((x,i)=>items.push(['💪 Kraft '+x.variant, x.date, 'strength', DB.strength.indexOf(x)]));
+  lg.runs.forEach(x=>items.push(['🏃 '+(x.variant==='L1'?'Lauf 1':'Lauf 2')+' · '+x.km+' km', x.date,'runs',DB.runs.indexOf(x)]));
+  lg.rides.forEach(x=>items.push(['🚴 Ride · '+x.km+' km', x.date,'rides',DB.rides.indexOf(x)]));
+  if(!items.length) return `<h2>Einträge KW ${kw}</h2><div class="card empty">Noch nichts eingetragen.</div>`;
+  return `<h2>Einträge KW ${kw}</h2><div class="card">`+items.map(it=>
+    `<div class="hist"><span>${it[0]}</span><span>${it[1]||''} <a onclick="delEntry('${it[2]}',${it[3]})" style="color:var(--bad);margin-left:8px;cursor:pointer">löschen</a></span></div>`
+  ).join('')+`</div>`;
+}
+function delEntry(type,idx){ if(!confirm('Eintrag löschen?'))return; DB[type].splice(idx,1); save(); renderLog(); }
+
+/* ===== FORTSCHRITT (Charts) ===== */
+let PROGTAB='gewicht';
+function renderProg(){
+  const v=$('#v-prog');
+  const totRide=sum(DB.rides.map(r=>r.km)), totRun=sum(DB.runs.map(r=>r.km)), totKraft=DB.strength.length;
+  const lastW = DB.weights.slice().sort((a,b)=>a.date<b.date?-1:1).slice(-1)[0];
+  v.innerHTML = `
+    <h2>Fortschritt</h2>
+    <div class="grid3">
+      <div class="stat"><div class="n">${lastW?lastW.kg:'–'}<small> kg</small></div><div class="l">Gewicht</div></div>
+      <div class="stat"><div class="n">${Math.round(totRide)}<small> km</small></div><div class="l">Rad gesamt</div></div>
+      <div class="stat"><div class="n">${Math.round(totRun)}<small> km</small></div><div class="l">Lauf gesamt</div></div>
+    </div>
+    <div class="seg">
+      <button class="${PROGTAB==='gewicht'?'on':''}" onclick="PROGTAB='gewicht';renderProg()">Gewicht</button>
+      <button class="${PROGTAB==='rad'?'on':''}" onclick="PROGTAB='rad';renderProg()">Rad-km</button>
+      <button class="${PROGTAB==='lauf'?'on':''}" onclick="PROGTAB='lauf';renderProg()">Lauf-km</button>
+    </div>
+    <div class="card"><canvas id="chart" height="240"></canvas><div id="legend" class="legend"></div></div>
+    ${kraftProgress()}
+    ${syncCard()}`;
+  requestAnimationFrame(drawChart);
+}
+function kraftProgress(){
+  if(!DB.strength.length) return '';
+  // strongest set per key lift over time
+  return `<h2>Kraft-Verlauf</h2><div class="card"><div class="muted" style="font-size:13px">${DB.strength.length} Einheiten erfasst. Größte Gewichte je Übung (letzte Einheit):</div>${
+    keyLiftSummary()}</div>`;
+}
+function keyLiftSummary(){
+  const last={};
+  DB.strength.forEach(s=>s.exercises.forEach(e=>{
+    const mx=Math.max(0,...e.sets.map(x=>+x.kg||0));
+    if(mx>0) last[e.name]=mx;
+  }));
+  const keys=Object.keys(last);
+  if(!keys.length) return '<div class="empty">Noch keine kg eingetragen.</div>';
+  return keys.map(k=>`<div class="hist"><span>${esc(k)}</span><b>${last[k]} kg</b></div>`).join('');
+}
+function drawChart(){
+  const cv=$('#chart'); if(!cv)return;
+  const dpr=window.devicePixelRatio||1;
+  const W=cv.clientWidth, H=240;
+  cv.width=W*dpr; cv.height=H*dpr; const c=cv.getContext('2d'); c.scale(dpr,dpr);
+  c.clearRect(0,0,W,H);
+  const padL=38,padR=12,padT=14,padB=26, gw=W-padL-padR, gh=H-padT-padB;
+  const css=getComputedStyle(document.documentElement);
+  const col=n=>css.getPropertyValue(n).trim();
+  if(PROGTAB==='gewicht') drawWeight(c,padL,padT,gw,gh,col,W,H,padB);
+  else drawWeeklyBars(c,padL,padT,gw,gh,col,W,H,padB,PROGTAB);
+}
+function drawWeight(c,padL,padT,gw,gh,col,W,H,padB){
+  // goal line: per week weightGoal; actual: DB.weights by date
+  const goals = PLAN.map(w=>w.weightGoal);
+  const minV=90, maxV=101;
+  const x=i=>padL+ (PLAN.length<=1?0:i/(PLAN.length-1))*gw;
+  const y=v=>padT+ (1-(v-minV)/(maxV-minV))*gh;
+  // grid
+  c.strokeStyle=col('--line'); c.fillStyle=col('--mut'); c.font='10px -apple-system,sans-serif'; c.lineWidth=1;
+  for(let v=90;v<=100;v+=2){ c.beginPath();c.moveTo(padL,y(v));c.lineTo(padL+gw,y(v));c.stroke();
+    c.fillText(v,4,y(v)+3); }
+  // goal line (dashed)
+  c.strokeStyle=col('--mut'); c.setLineDash([5,4]); c.lineWidth=1.5; c.beginPath();
+  goals.forEach((g,i)=>{ const px=x(i),py=y(g); i?c.lineTo(px,py):c.moveTo(px,py); }); c.stroke(); c.setLineDash([]);
+  // actual points mapped to nearest week by date
+  const ws = DB.weights.slice().sort((a,b)=>a.date<b.date?-1:1);
+  if(ws.length){
+    c.strokeStyle=col('--acc'); c.lineWidth=2.5; c.beginPath();
+    const pts=ws.map(w=>{ const d=new Date(w.date); let idx=0;
+      PLAN.forEach((p,i)=>{const s=parseStart(p.period); if(s&&d>=s)idx=i;});
+      // fractional within plan for x
+      return [x(idx), y(Math.max(minV,Math.min(maxV,w.kg)))];
+    });
+    pts.forEach((p,i)=> i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));
+    c.stroke();
+    c.fillStyle=col('--acc'); pts.forEach(p=>{c.beginPath();c.arc(p[0],p[1],3.5,0,7);c.fill();});
+  }
+  // x labels (every ~5 weeks)
+  c.fillStyle=col('--mut');
+  PLAN.forEach((w,i)=>{ if(i%5===0||i===PLAN.length-1){ c.fillText('KW'+w.kw, x(i)-12, padT+gh+16);} });
+  $('#legend').innerHTML = `<span><span class="dot" style="background:${col('--acc')}"></span>Ist-Gewicht</span><span><span class="dot" style="background:${col('--mut')}"></span>Ziel-Kurve (100→93)</span>`;
+}
+function drawWeeklyBars(c,padL,padT,gw,gh,col,W,H,padB,mode){
+  const goalKey = mode==='rad'?'radKm':null;
+  const data = PLAN.map(w=>{
+    const lg=wkLogs(w.kw);
+    const ist = mode==='rad'? sum(lg.rides.map(r=>r.km)) : sum(lg.runs.map(r=>r.km));
+    const goal = mode==='rad'? w.radKm : (+(w.laufGoal.match(/\d+/)||[0])[0]);
+    return {kw:w.kw, ist, goal};
+  });
+  const maxV=Math.max(10,...data.map(d=>Math.max(d.ist,d.goal)))*1.1;
+  const n=data.length, bw=gw/n*0.62, gap=gw/n;
+  const y=v=>padT+(1-v/maxV)*gh;
+  c.strokeStyle=col('--line'); c.fillStyle=col('--mut'); c.font='10px -apple-system,sans-serif';
+  for(let k=0;k<=4;k++){ const v=maxV*k/4; c.beginPath();c.moveTo(padL,y(v));c.lineTo(padL+gw,y(v));c.stroke();
+    c.fillText(Math.round(v),4,y(v)+3); }
+  const accent = mode==='rad'?col('--blue'):col('--good');
+  data.forEach((d,i)=>{
+    const cx=padL+gap*i+gap*0.19;
+    // goal (ghost)
+    c.fillStyle=col('--line'); c.fillRect(cx,y(d.goal),bw,padT+gh-y(d.goal));
+    // ist
+    c.fillStyle=accent; c.fillRect(cx,y(d.ist),bw,padT+gh-y(d.ist));
+    if(i%5===0||i===n-1){c.fillStyle=col('--mut');c.fillText('KW'+d.kw,cx-6,padT+gh+16);}
+  });
+  $('#legend').innerHTML = `<span><span class="dot" style="background:${accent}"></span>Ist</span><span><span class="dot" style="background:${col('--line')}"></span>Ziel/Woche</span>`;
+}
+
+/* ===== HOTEL / REISE-WORKOUT (20/10 Timer) ===== */
+let T=null, TICK=null, EXPRESS=false, AC=null, WAKE=null;
+const WORK=20, REST=10, PREP=10;
+function renderHotel(){
+  const v=$('#v-hotel');
+  if(T){ renderTimer(); return; }
+  v.innerHTML = `
+   <h2>🧳 Hotel-/Reise-Workout</h2>
+   <div class="card tight"><div class="muted" style="font-size:13px">20 Sek Belastung, 10 Sek Pause – der Reihe nach durch. Ersatz für Kraft A/B auf Reisen. <span style="color:var(--blue)">Blau markiert</span> = knieschonende Ersatzübung (kein Springen).</div></div>
+   ${sessionCard('A')}
+   ${sessionCard('B')}
+   <small class="note" style="display:block;margin-top:4px">Ton signalisiert jeden Wechsel. Display bleibt während des Workouts an (sofern dein Gerät das erlaubt). Aufwärmen: 3 Min locker (Hüftkreisen, Beinpendel, Glute Bridges).</small>`;
+}
+function sessionCard(s){
+  const d=REISE[s], n=d.exercises.length+(d.finishers?d.finishers.length:0);
+  const exp = s==='A';
+  return `<div class="card">
+    <div class="row"><b style="font-size:17px">${esc(d.title)}</b><span class="chip acc">${esc(d.dur)}</span></div>
+    <div class="muted" style="font-size:13px;margin:4px 0 10px">${n} Übungen${s==='A'?' · 4 Runden':''} · je 20/10</div>
+    ${exp?`<label class="row" style="margin-bottom:10px;font-size:13.5px"><span>Express (nur 2 Runden, ~8 Min)</span><input type="checkbox" id="exp${s}" style="width:auto" ${EXPRESS?'checked':''} onchange="EXPRESS=this.checked"></label>`:''}
+    <button class="btn" onclick="startReise('${s}')">▶ Session ${s} starten</button>
+    <details style="margin-top:10px"><summary class="muted" style="font-size:13px;cursor:pointer">Übungen ansehen</summary>
+      <div class="exlist" style="margin-top:8px">${d.exercises.concat(d.finishers||[]).map((e,i)=>`<div><span>${i+1}. ${esc(e.n)}${e.swap?'<span class="swapb">Ersatz</span>':''}</span></div>`).join('')}</div>
+    </details>
+  </div>`;
+}
+function buildSteps(s){
+  const d=REISE[s];
+  const list=d.exercises.concat(d.finishers||[]);
+  const rounds = s==='A' ? (EXPRESS?d.expressRounds:d.rounds) : d.rounds;
+  const steps=[{type:'prep',dur:PREP}];
+  for(let r=0;r<rounds;r++) list.forEach(ex=>{
+    steps.push({type:'work',dur:WORK,ex,round:r+1,rounds});
+    steps.push({type:'rest',dur:REST,ex,round:r+1,rounds});
+  });
+  if(steps[steps.length-1].type==='rest') steps.pop();
+  return steps;
+}
+function startReise(s){
+  initAudio();
+  const steps=buildSteps(s);
+  T={sess:s, steps, idx:0, left:steps[0].dur, running:true,
+     workTotal:steps.filter(x=>x.type==='work').length, workDone:0,
+     plannedMin: Math.round(steps.reduce((a,b)=>a+b.dur,0)/60)};
+  requestWake();
+  renderTimer();
+  clearInterval(TICK);
+  TICK=setInterval(()=>{
+    if(!T||!T.running) return;
+    T.left--;
+    if(T.left<=0){ advance(); }
+    else { setNum(T.left); if(T.left<=3) beep(900,80); }
+  },1000);
+}
+function advance(){
+  const cur=T.steps[T.idx];
+  if(cur.type==='work') T.workDone++;
+  T.idx++;
+  if(T.idx>=T.steps.length){ finishReise(); return; }
+  T.left=T.steps[T.idx].dur;
+  beep(T.steps[T.idx].type==='work'?1300:620,170);
+  renderTimer();
+}
+function nextWork(){
+  for(let i=T.idx+1;i<T.steps.length;i++) if(T.steps[i].type==='work') return T.steps[i].ex;
+  return null;
+}
+function renderTimer(){
+  const st=T.steps[T.idx];
+  const ph = st.type==='work'?'Arbeit':st.type==='rest'?'Pause':'Bereit machen';
+  let exHTML='', nxtHTML='';
+  if(st.type==='work'){
+    exHTML=`<div class="exn">${esc(st.ex.n)}${st.ex.swap?'<span class="swapb">Ersatz</span>':''}</div><div class="extip">${esc(st.ex.tip||'')}</div>`;
+    nxtHTML = `Runde ${st.round}/${st.rounds} · Übung ${T.workDone+1}/${T.workTotal}`;
+  } else if(st.type==='rest'){
+    const nx=nextWork();
+    exHTML=`<div class="exn" style="opacity:.85">Pause</div><div class="extip">Gleich: ${nx?esc(nx.n):'–'}</div>`;
+    nxtHTML = `Runde ${st.round}/${st.rounds} · ${T.workDone}/${T.workTotal} geschafft`;
+  } else {
+    const nx=nextWork();
+    exHTML=`<div class="exn">Los geht's!</div><div class="extip">Erste Übung: ${nx?esc(nx.n):'–'}</div>`;
+  }
+  const pct = Math.round(T.workDone/T.workTotal*100);
+  $('#v-hotel').innerHTML = `
+    <h2>🧳 Session ${T.sess}${T.sess==='A'&&EXPRESS?' · Express':''}</h2>
+    <div class="tmr ${st.type}">
+      <div class="ph">${ph}</div>
+      <div class="big" id="tmrNum">${T.left}</div>
+      ${exHTML}
+      <div class="nxt">${nxtHTML}</div>
+    </div>
+    <div class="ovbar"><i style="width:${pct}%"></i></div>
+    <div class="tmrctl">
+      <button class="btn sec" onclick="skipStep()">⏭ Skip</button>
+      <button class="btn" id="ppBtn" onclick="togglePause()">${T.running?'⏸ Pause':'▶ Weiter'}</button>
+      <button class="btn sec" onclick="stopReise()">⏹ Stop</button>
+    </div>
+    <small class="note" style="display:block;text-align:center">Geplant: ~${T.plannedMin} Min</small>`;
+}
+function setNum(n){ const e=$('#tmrNum'); if(e) e.textContent=n; }
+function togglePause(){ if(!T)return; T.running=!T.running; const b=$('#ppBtn'); if(b) b.textContent=T.running?'⏸ Pause':'▶ Weiter'; }
+function skipStep(){ if(T) advance(); }
+function stopReise(){ clearInterval(TICK); TICK=null; T=null; releaseWake(); renderHotel(); }
+function finishReise(){
+  clearInterval(TICK); TICK=null; releaseWake();
+  beep(1500,400);
+  const s=T.sess, mins=T.plannedMin; T=null;
+  $('#v-hotel').innerHTML = `
+    <h2>✅ Geschafft!</h2>
+    <div class="card" style="text-align:center">
+      <div style="font-size:40px">🎉</div>
+      <div style="font-size:18px;font-weight:750;margin:6px 0">Session ${s} fertig</div>
+      <div class="muted" style="font-size:14px">~${mins} Min · zählt als Kraft-Einheit</div>
+    </div>
+    <div class="card">
+      <div class="grid2">
+        <div class="field"><label class="f">Woche</label><select id="reiseKw">${PLAN.map((x,i)=>`<option ${i===currentWeekIdx()?'selected':''}>KW ${x.kw}</option>`).join('')}</select></div>
+        <div class="field"><label class="f">Gefühl 1–10</label><input type="number" inputmode="numeric" id="reiseFeel" placeholder="7"></div>
+      </div>
+      <button class="btn" onclick="saveReise('${s}',${mins})">Als Einheit speichern</button>
+      <button class="btn ghost sm" style="width:100%;margin-top:10px" onclick="renderHotel()">Nur zurück</button>
+    </div>`;
+}
+function saveReise(s,mins){
+  const kwSel=$('#reiseKw'); const kw=PLAN[kwSel?kwSel.selectedIndex:currentWeekIdx()].kw;
+  DB.strength.push({kw, variant:'Reise '+s, date:todayStr(), bw:null,
+    feel:$('#reiseFeel')?.value||null, notes:'Reise-Workout Session '+s+' · ~'+mins+' Min', exercises:[]});
+  save(); pushSync(); toast('Reise-Workout gespeichert ✓'); go('heute');
+}
+function initAudio(){ try{ if(!AC) AC=new (window.AudioContext||window.webkitAudioContext)(); if(AC.state==='suspended') AC.resume(); }catch(e){} }
+function beep(f,ms){ try{ if(!AC)return; const o=AC.createOscillator(),g=AC.createGain(); o.type='sine'; o.frequency.value=f; o.connect(g); g.connect(AC.destination); g.gain.setValueAtTime(0.0001,AC.currentTime); g.gain.exponentialRampToValueAtTime(0.18,AC.currentTime+0.01); g.gain.exponentialRampToValueAtTime(0.0001,AC.currentTime+ms/1000); o.start(); o.stop(AC.currentTime+ms/1000+0.02);}catch(e){} }
+async function requestWake(){ try{ if('wakeLock' in navigator) WAKE=await navigator.wakeLock.request('screen'); }catch(e){} }
+function releaseWake(){ try{ if(WAKE){WAKE.release(); WAKE=null;} }catch(e){} }
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible' && T && T.running) requestWake(); });
+
+/* ===== INIT ===== */
+ensureIds(); renderHeute(); updateSyncDot(); pushSync();
+</script>
+</body>
+</html>
